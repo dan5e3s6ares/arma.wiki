@@ -1,2 +1,1 @@
-![flowchart](https://github.com/dan5e3s6ares/a-real-mock-api/assets/65497190/ec44697a-905d-4460-8db0-afb2f6f5e5d6)
 image::https://github.com/dan5e3s6ares/a-real-mock-api/assets/65497190/ec44697a-905d-4460-8db0-afb2f6f5e5d6[First]
